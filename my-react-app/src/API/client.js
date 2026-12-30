@@ -1,7 +1,7 @@
 import axios from "axios";
 
 export const API_URL = (
-  import.meta.env.VITE_API_URL || "http://localhost:8080"
+  import.meta.env.VITE_API_URL || "https://groceries-shop-1.onrender.com"
 ).replace(/\/+$/, "");
 
 export const api = axios.create({
